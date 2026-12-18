@@ -1,0 +1,17 @@
+{
+  "name": "tax-pit-payroll-05kk-2026",
+  "displayName": "Tính khấu trừ Thuế TNCN biểu 5 bậc (15,5tr/6,2tr) và lập 05/KK-TNCN",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/tax-pit-payroll-05kk-2026",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Tính khấu trừ Thuế TNCN biểu 5 bậc (15,5tr/6,2tr) và lập 05/KK-TNCN - Tính thuế TNCN từ tiền lương | AI Skill Thuế 2026",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill tax-pit-payroll-05kk-2026 cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho tax-pit-payroll-05kk-2026"
+  ]
+}
